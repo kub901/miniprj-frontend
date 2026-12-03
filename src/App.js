@@ -1,7 +1,7 @@
 import "./App.css";
 
 import Home from "./pages/Home";
-
+import FloatingAIButton from "./pages/FloatingAIButton";
 import Layout from "./pages/Layout";
 import Login from "./pages/Login";
 import Signup from "./pages/SignUp";
@@ -72,6 +72,7 @@ function App() {
           <Route path="/ai" element={<AiAssistant />} />
         </Route>
       </Routes>
+      <FloatingAIButton />
     </Router>
   );
 }
